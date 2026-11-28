@@ -45,6 +45,7 @@ Composer を使わない場合は、IO_JPEGXR、IO_TIFF、IO_Bit のディレク
 | [設計](https://github.com/yoya/IO_JPEGXR/wiki/Design) | クラスの構成、JPEG XR のファイルの構造と主なタグ、エラー時の挙動、既知の制限 |
 | [利用方](https://github.com/yoya/IO_JPEGXR/wiki/Usage) | 読む・画像データを取り出す・エラーを扱うコード例と、`sample/jpegxrdump.php` の使い方 |
 | [機能](https://github.com/yoya/IO_JPEGXR/wiki/API) | メソッドとプロパティ (IO_TIFF のもの) |
+| [JPEG XR 形式](https://github.com/yoya/IO_JPEGXR/wiki/Format) | JPEG XR の構造の解説 (入門から実務まで、図付き) |
 
 # テスト
 
