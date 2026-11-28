@@ -50,6 +50,15 @@ Composer を使わない場合は、IO_JPEGXR、IO_TIFF、IO_Bit のディレク
 | [機能](https://github.com/yoya/IO_JPEGXR/wiki/API) | メソッドとプロパティ (IO_TIFF のもの) |
 | [JPEG XR 形式](https://github.com/yoya/IO_JPEGXR/wiki/Format) | JPEG XR の構造の解説 (入門から実務まで、図付き) |
 
+# 関連ライブラリ
+
+| ライブラリ | 関係 |
+|---|---|
+| [IO_Bit](https://github.com/yoya/IO_Bit/wiki) | バイト・ビット単位で読み書きする土台のライブラリ |
+| [IO_TIFF](https://github.com/yoya/IO_TIFF/wiki) | IO_JPEGXR は IO_TIFF を継承する (依存)。.jxr は TIFF と同じ IFD の構造 |
+
+ほかの画像の形式: [IO_PNG](https://github.com/yoya/IO_PNG/wiki), [IO_JPEG](https://github.com/yoya/IO_JPEG/wiki), [IO_JPEG2000](https://github.com/yoya/IO_JPEG2000/wiki), [IO_GIF](https://github.com/yoya/IO_GIF/wiki), [IO_WebP](https://github.com/yoya/IO_WebP/wiki), [IO_HEIF](https://github.com/yoya/IO_HEIF/wiki), [IO_AVIF](https://github.com/yoya/IO_AVIF/wiki), [IO_Exif](https://github.com/yoya/IO_Exif/wiki), [IO_ICC](https://github.com/yoya/IO_ICC/wiki)。IO_* の全体は [IO_Bit の Wiki](https://github.com/yoya/IO_Bit/wiki) の一覧にあります。
+
 # テスト
 
 ```
