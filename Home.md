@@ -13,10 +13,7 @@ IO_JPEGXR は、JPEG XR (拡張子 .jxr / .wdp) の TIFF ベースのコンテ�
 
 PHP 5.4 以降、IO_Bit (`^4.0`)、IO_TIFF (`^1.2`) が必要です。
 
-yoya/io_jpegxr は Packagist に登録されていないので、Composer ではリポジトリを指定してから入れます。
-
 ```
-% composer config repositories.io_jpegxr vcs https://github.com/yoya/IO_JPEGXR
 % composer require yoya/io_jpegxr
 ```
 

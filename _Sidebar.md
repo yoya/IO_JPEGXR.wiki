@@ -11,6 +11,7 @@
 ### リンク
 
 - [GitHub リポジトリ](https://github.com/yoya/IO_JPEGXR)
+- [Packagist (yoya/io_jpegxr)](https://packagist.org/packages/yoya/io_jpegxr)
 
 ---
 
