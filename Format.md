@@ -143,7 +143,7 @@ T.832 の Table A.4 のタグです (必須は 5 個)。
 | 0xBCC2 | ALPHA_OFFSET | BYTE, USHORT, ULONG | 1 | | 別に持つアルファの画像データの位置 |
 | 0xBCC3 | ALPHA_BYTE_COUNT | BYTE, USHORT, ULONG | 1 | | 同じく大きさ |
 | 0xBCC4 / 0xBCC5 | IMAGE_BAND_PRESENCE / ALPHA_BAND_PRESENCE | BYTE | 1 | | どの周波数帯まで入っているか |
-| 0xEA1C | PADDING_DATA | UNDEFINED | 可変 | | 埋め草 |
+| 0xEA1C | PADDING_DATA | UNDEFINED | 可変 | | 詰め物 (padding) |
 
 ほかに、XMP (0x02BC)、Exif IFD (0x8769)、ICC プロファイル (0x8773) のタグを置けます。
 この表に無いタグのうち、0x1000〜0x3FFF と 0x5000〜0x7FFF は将来のために予約されていて、デコーダは読み飛ばします。
