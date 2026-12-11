@@ -214,6 +214,14 @@ JPEG XR を読むプログラムでは、次の点に気を付けます。
 
 そのほかの制限は [[設計|Design]] の「既知の制限」にあります。
 
+## PixelFormat の GUID は IFD より前にも置ける
+
+`rgb.jxr` と `rgb-values-first.jxr` は同じタグを異なる配置で持つ。後者はヘッダ直後に外部値を置き、その後ろに IFD を置く。PixelFormat は 16 バイトの GUID なので値欄には収まらず、エントリからファイル先頭側へ戻って読む。
+
+GUID の文字列表記にもひと癖ある。`6FDDC324-4E03-4BFE` で始まる GUID の先頭 8 バイトは `24 C3 DD 6F 03 4E FE 4B`。先頭の 32、16、16 ビットの各フィールド内でバイト順が反転する。16 バイト全体を逆順にすると後半まで入れ替わる。
+
+[テストデータ生成コード](https://github.com/yoya/IO_JPEGXR/blob/master/tests/data/make.php) · [テストの期待値](https://github.com/yoya/IO_JPEGXR/blob/master/tests/run.php)
+
 ## 仕様
 
 - [ITU-T T.832](https://www.itu.int/rec/T-REC-T.832) (JPEG XR の符号化方式と、Annex A のファイル形式。ISO/IEC 29199-2)
