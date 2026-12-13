@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300" font-family="sans-serif" font-size="12">
+  <rect width="780" height="300" fill="#fff"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#222">PIXEL_FORMAT の 16 バイトと GUID の文字列の対応</text>
+  <text x="20" y="46" fill="#666" font-size="11">24bppBGR の例。T.832 の表 A.6 はファイルの中の並びで書き、Windows の GUID の文字列は前の 3 フィールドをリトルエンディアンの数として書く</text>
+  <text x="20" y="80" fill="#222">ファイルの中</text>
+  <g stroke="#333">
+    <rect x="110" y="62" width="160" height="30" fill="#cfe3ff"/>
+    <rect x="270" y="62" width="80" height="30" fill="#d6f0d0"/>
+    <rect x="350" y="62" width="80" height="30" fill="#ffe2b8"/>
+    <rect x="430" y="62" width="280" height="30" fill="#eadcff"/>
+    <rect x="670" y="62" width="40" height="30" fill="#f8c8c8"/>
+  </g>
+  <g font-family="monospace" fill="#222" text-anchor="middle">
+    <text x="190" y="82">24 C3 DD 6F</text>
+    <text x="310" y="82">03 4E</text>
+    <text x="390" y="82">FE 4B</text>
+    <text x="545" y="82">B1 85 3D 77 76 8D C9</text>
+    <text x="690" y="82">0C</text>
+  </g>
+  <text x="20" y="150" fill="#222">GUID の文字列</text>
+  <g stroke="#333">
+    <rect x="110" y="132" width="160" height="30" fill="#cfe3ff"/>
+    <rect x="270" y="132" width="80" height="30" fill="#d6f0d0"/>
+    <rect x="350" y="132" width="80" height="30" fill="#ffe2b8"/>
+    <rect x="430" y="132" width="280" height="30" fill="#eadcff"/>
+    <rect x="670" y="132" width="40" height="30" fill="#f8c8c8"/>
+  </g>
+  <g font-family="monospace" fill="#222" text-anchor="middle">
+    <text x="190" y="152">6FDDC324-</text>
+    <text x="310" y="152">4E03-</text>
+    <text x="390" y="152">4BFE-</text>
+    <text x="545" y="152">B185-3D77768DC9</text>
+    <text x="690" y="152">0C</text>
+  </g>
+  <g fill="#555" font-size="11" text-anchor="middle">
+    <text x="190" y="116">4 バイトを逆順</text>
+    <text x="310" y="116">2 バイトを逆順</text>
+    <text x="390" y="116">2 バイトを逆順</text>
+    <text x="545" y="116">そのままの順</text>
+  </g>
+  <g fill="#444" font-size="11">
+    <text x="20" y="196">表 A.6 の 79 個の値は、最後の 1 バイト以外が全部同じ (24C3DD6F034EFE4BB1853D77768DC9)。最後のバイト (赤) が形式を決める。</text>
+    <text x="20" y="214">最後のバイトは 0x05 (BlackWhite) から 0x56 (40bppCMYKDIRECTAlpha) までに散らばり、0x06, 0x07, 0x3C は表に無い。</text>
+    <text x="20" y="232">T.832 は、これらの値が元は UUID (ISO/IEC 11578) だったと注記している。名前は Windows Imaging Component の GUID_WICPixelFormat… と同じ。</text>
+    <text x="20" y="256">IO_JPEGXR は GUID を 16 バイトのまま持ち、名前には直さない。</text>
+  </g>
+</svg>
